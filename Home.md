@@ -8,12 +8,14 @@ Beau
 Nandita
 
 ## Analysing
+During  this sprint we started with workshops about screenreaders, color contrast lighthouse and more to use for my research. we worked in and split the tasks.
 
  
-## Bouwen
+## Building
+just a lot of testing and writing lol.
 
 ## Integrate
-
+we uploaded and merged all the parts.
 
 ## testing
-
+testing was more grammar checks and layout

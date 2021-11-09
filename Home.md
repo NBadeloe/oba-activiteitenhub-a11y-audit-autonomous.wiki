@@ -8,7 +8,7 @@ Beau
 Nandita
 
 ## Analysing
-During  this sprint we started with workshops about screenreaders, color contrast lighthouse and more to use for my research. we worked in and split the tasks.
+During  this sprint we started with workshops about screenreaders, color contrast lighthouse and more to use for my research. we worked in duo's and split the tasks. Emona and me worked on the activity page and Matthijs and Beau worked on the agenda
 
  
 ## Building
